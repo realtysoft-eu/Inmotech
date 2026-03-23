@@ -1,0 +1,23 @@
+﻿.ro_lst > div:last-child{
+	 grid-column: 2 / -1;
+}
+.firstHeading {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+#bodyContent {
+    width: 50%;
+    float: left;
+    padding-left: 10px;
+}
+#bodyContent a {
+    display: inline-block;
+    background: #EFEFEF;
+    padding: 10px;
+    text-transform: uppercase;
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: 400;
+    border: 1px solid #ccc;
+}
